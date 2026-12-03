@@ -2,9 +2,9 @@ github.com/ebitengine/purego v0.11.3 h1:OB+JLpdm7ioymhyA+6s5kbb/uOuYycAgL8NNTFc5
 github.com/ebitengine/purego v0.11.3/go.mod h1:DCHPP08djqhNSoTfImcnHYQRZmd0qhakvrozqaEYhGQ=
 github.com/go-images/depth v0.5.0 h1:zRi3+gERBqJ6ahJtJXurYbdmRkRGMQbqKIRg/HiPL/0=
 github.com/go-images/depth v0.5.0/go.mod h1:HRbR7c71admYRrKzEJdDFtV4Ftto+GFUN55ehka1TPM=
-github.com/go-macos/coreml v0.3.0 h1:mjPjbmLs04P3gcSJjl5g/56vmLcVF2/EZcsVC/I+bL4=
-github.com/go-macos/coreml v0.3.0/go.mod h1:q/3mlZatF2e+Jv8LyeN3sJw6E3iHKtsROl/fZmGhsYk=
+github.com/go-macos/coreml v0.4.0 h1:AlnzCuZlJlpHfglbHAeWYQxQBhfN/7WHgFVsH9+1gVo=
+github.com/go-macos/coreml v0.4.0/go.mod h1:TGg7Z2IqNOY3Gl2Jg94fBM8BMyVA2qeFM7/M2ffyEn4=
 github.com/go-macos/metal v0.8.0 h1:BWv+rlHEwvbBwFtHuZzLvnjoqb14hvIftmHMhWP4MOA=
 github.com/go-macos/metal v0.8.0/go.mod h1:BiclSGJgONDekug12CQtlINic9zMmXF7m/iA7bQn4hM=
-github.com/go-macos/objc v0.12.0 h1:/WmB4C1CQd5RkqBRvnHNljEFtOTvytPA9fkD87xuJVQ=
-github.com/go-macos/objc v0.12.0/go.mod h1:ao+SmTFBrkZdP+488hFTrSFvCtJ36McKKhNNOlcFXrQ=
+github.com/go-macos/objc v0.13.0 h1:c7dvIpoHa94F8LSol0fXuf58nv++vwen9Z89jEfxAWw=
+github.com/go-macos/objc v0.13.0/go.mod h1:ao+SmTFBrkZdP+488hFTrSFvCtJ36McKKhNNOlcFXrQ=
